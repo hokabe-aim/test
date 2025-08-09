@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScriptサンプル</title>
+</head>
+<body>
+  <h1>JavaScriptサンプル</h1>
+  <button id="showMessageBtn">メッセージ表示</button>
+  <p id="messageArea"></p>
+
+  <script>
+    document.getElementById('showMessageBtn').onclick = function() {
+      document.getElementById('messageArea').textContent = 'こんにちは！JavaScriptが実行されました。';
+    };
+  </script>
+</body>
+</html>
